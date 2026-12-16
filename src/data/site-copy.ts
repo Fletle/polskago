@@ -1,0 +1,138 @@
+export type Locale = "ru" | "uk" | "be" | "pl" | "en";
+
+export const siteCopy = {
+  ru: {
+    languageLabel: "Язык интерфейса",
+    navPath: "Программа",
+    navMethod: "Как это работает",
+
+    navPricing: "Тарифы",
+    heroEyebrow: "Подготовка к Карте поляка без сухой зубрёжки",
+    heroTitle: "Сдай собеседование на Карту поляка уверенно",
+    heroBody: "История, традиции, культура и важные даты превращены в короткие уроки, повторения и тренировку реального собеседования.",
+    heroProof: "На основе конспектов, по которым экзамен уже сдан",
+    trialCta: "Попробовать бесплатно",
+    planCta: "Настроить план",
+    previewToday: "Твоя цель сегодня",
+    previewTopic: "Рождение польского государства",
+    previewQuestion: "В каком году произошло Крещение Польши?",
+    previewProgress: "3 из 5 шагов",
+    previewStreak: "7 дней подряд",
+    pathEyebrow: "От 966 года до современной Польши",
+    pathTitle: "Что доступно в раннем доступе",
+    pathBody: "Три готовых урока показывают реальный формат курса. Новые темы будут добавляться по результатам beta-теста.",
+    modules: [
+      { title: "Фундамент истории", body: "Крещение Польши, первые правители и ключевые даты государства.", meta: "1 урок · 6 заданий" },
+      { title: "Независимость и XX век", body: "Разделы, Конституция 3 мая и восстановление независимости.", meta: "1 урок · 6 заданий" },
+      { title: "Праздники и традиции", body: "Вигилия, Пасха и важные польские обычаи.", meta: "1 урок · 6 заданий" },
+    ],
+    methodEyebrow: "Каждый день — одна ясная победа",
+    methodTitle: "Как проходит обучение",
+    methodSteps: [
+      { title: "Пойми", body: "Короткая история с контекстом вместо бездумного списка дат." },
+      { title: "Ответь", body: "Выбери варианты, сопоставь пары, впиши ответ или собери хронологию." },
+      { title: "Закрепи", body: "Система вернёт вопрос именно тогда, когда он начинает забываться." },
+    ],
+    plannerEyebrow: "Экзамен диктует темп — не шаблон курса",
+    plannerTitle: "План, который ускоряется вместе с дедлайном",
+    plannerBody: "Укажи дату, доступное время и желаемый темп. PolskaGo пересчитает новые карточки, повторения и длительность занятия.",
+    calculateCta: "Рассчитать мой день",
+    planTitle: "Твой персональный план",
+    examDate: "Дата экзамена",
+    dailyMinutes: "Минут в день",
+    paceLegend: "Темп обучения",
+    relaxed: "Спокойно",
+    balanced: "Баланс",
+    sprint: "Спринт",
+    daysUntilExam: "дней до экзамена",
+    newUnits: "новых карточек",
+    reviewUnits: "повторений",
+    estimatedMinutes: "минут на сессию",
+    overload: "Срок очень близко — увеличь время в день или выбери более позднюю дату.",
+
+    pricingEyebrow: "Начни бесплатно, плати только за полный маршрут",
+    pricingTitle: "Выбери режим подготовки",
+    pricingBody: "Сначала пройди бесплатный урок. Ранний доступ открывает все готовые уроки и будущие обновления beta-версии.",
+    plans: [
+      { id: "trial", name: "Пробный", price: "0 zł", suffix: "навсегда", description: "Проверь формат без карты и регистрации.", features: ["1 интерактивный урок", "4 экзаменационных вопроса", "Предварительный расчёт нагрузки"], cta: "Открыть пробный урок" },
+      { id: "full", name: "Ранний доступ", price: "39 zł", suffix: "/ месяц", description: "Все готовые уроки, сохранение прогресса и новые темы по мере выпуска.", features: ["3 полных урока", "18 заданий пяти типов", "Умные повторения", "Все beta-обновления"], cta: "Выбрать полный курс", featured: true },
+      { id: "sprint", name: "Экзамен скоро", price: "69 zł", suffix: "/ месяц", description: "Интенсивный маршрут и больше практики каждый день.", features: ["Всё из полного курса", "Спринт-план", "Ежедневная симуляция", "Приоритет сложных тем"], cta: "Включить спринт" },
+    ],
+    securePayment: "Безопасная оплата через Stripe · отмена подписки в любой момент",
+    faqTitle: "Перед стартом",
+    faq: [
+      { q: "Это официальный курс государства?", a: "Нет. Это независимый учебный сервис для подготовки. Перед запуском весь контент пройдёт редакторскую проверку." },
+      { q: "Подойдёт, если экзамен через неделю?", a: "Да, но план честно покажет интенсивную нагрузку и предложит увеличить ежедневное время." },
+      { q: "Нужно хорошо знать польский?", a: "Интерфейс доступен на пяти языках, а ключевые формулировки постепенно переводятся на польский." },
+    ],
+    trialLabel: "Пробный урок",
+    correct: "Верно!",
+    tryAgain: "Почти. Попробуй ещё раз.",
+    next: "Дальше",
+    finish: "Завершить урок",
+    completedTitle: "Первый шаг сделан",
+    completedBody: "Пробный урок завершён. Создай аккаунт, чтобы сохранить прогресс и узнать о новых уроках.",
+    close: "Закрыть",
+    questionOf: "вопрос",
+    footerBody: "История и культура Польши — понятным языком, в правильном темпе.",
+    footerNote: "Независимый образовательный проект. Не является официальным государственным сервисом.",
+  },
+  uk: {
+    languageLabel: "Мова інтерфейсу", navPath: "Програма", navMethod: "Як це працює", navPricing: "Тарифи",
+    heroEyebrow: "Підготовка до Карти поляка без сухого зубріння", heroTitle: "Склади співбесіду на Карту поляка впевнено", heroBody: "Історію, традиції, культуру й важливі дати перетворено на короткі уроки, повторення та тренування реальної співбесіди.", heroProof: "На основі конспектів, за якими іспит уже складено", trialCta: "Спробувати безкоштовно", planCta: "Налаштувати план",
+    previewToday: "Твоя ціль сьогодні", previewTopic: "Народження польської держави", previewQuestion: "У якому році відбулося Хрещення Польщі?", previewProgress: "3 з 5 кроків", previewStreak: "7 днів поспіль",
+    pathEyebrow: "Від 966 року до сучасної Польщі", pathTitle: "Що доступно в ранньому доступі", pathBody: "Три готові уроки показують реальний формат курсу. Нові теми додаватимуться за результатами beta-тесту.",
+    modules: [
+      { title: "Фундамент історії", body: "Хрещення Польщі, перші правителі та ключові дати держави.", meta: "1 урок · 6 завдань" }, { title: "Незалежність і XX століття", body: "Поділи, Конституція 3 травня та відновлення незалежності.", meta: "1 урок · 6 завдань" }, { title: "Свята й традиції", body: "Вігілія, Великдень і важливі польські звичаї.", meta: "1 урок · 6 завдань" }
+    ],
+    methodEyebrow: "Щодня — одна зрозуміла перемога", methodTitle: "Як відбувається навчання", methodSteps: [{ title: "Зрозумій", body: "Коротка історія з контекстом замість бездумного списку дат." }, { title: "Відповідай", body: "Обери варіанти, зістав пари, введи відповідь або склади хронологію." }, { title: "Закріпи", body: "Система поверне питання саме тоді, коли воно починає забуватися." }],
+    plannerEyebrow: "Іспит задає темп — не шаблон курсу", plannerTitle: "План, що прискорюється разом із дедлайном", plannerBody: "Вкажи дату, доступний час і бажаний темп. PolskaGo перерахує нові картки, повторення й тривалість заняття.", calculateCta: "Розрахувати мій день", planTitle: "Твій персональний план", examDate: "Дата іспиту", dailyMinutes: "Хвилин на день", paceLegend: "Темп навчання", relaxed: "Спокійно", balanced: "Баланс", sprint: "Спринт", daysUntilExam: "днів до іспиту", newUnits: "нових карток", reviewUnits: "повторень", estimatedMinutes: "хвилин на сесію", overload: "Термін дуже близько — збільш час на день або обери пізнішу дату.",
+
+    pricingEyebrow: "Почни безкоштовно, плати лише за повний маршрут", pricingTitle: "Обери режим підготовки", pricingBody: "Спочатку пройди безкоштовний урок. Ранній доступ відкриває готові уроки й усі майбутні beta-оновлення.",
+    plans: [{ id: "trial", name: "Пробний", price: "0 zł", suffix: "назавжди", description: "Перевір формат без картки й реєстрації.", features: ["1 інтерактивний урок", "4 екзаменаційні питання", "Попередній розрахунок навантаження"], cta: "Відкрити пробний урок" }, { id: "full", name: "Ранній доступ", price: "39 zł", suffix: "/ місяць", description: "Готові уроки, збереження прогресу та нові теми після випуску.", features: ["3 повні уроки", "18 завдань п'яти типів", "Розумні повторення", "Усі beta-оновлення"], cta: "Обрати повний курс", featured: true }, { id: "sprint", name: "Іспит скоро", price: "69 zł", suffix: "/ місяць", description: "Інтенсивний маршрут і більше практики щодня.", features: ["Усе з повного курсу", "Спринт-план", "Щоденна симуляція", "Пріоритет складних тем"], cta: "Увімкнути спринт" }],
+    securePayment: "Безпечна оплата через Stripe · скасування будь-коли", faqTitle: "Перед стартом", faq: [{ q: "Це офіційний державний курс?", a: "Ні. Це незалежний навчальний сервіс. Перед запуском увесь контент пройде редакторську перевірку." }, { q: "Підійде, якщо іспит за тиждень?", a: "Так, але план чесно покаже інтенсивне навантаження й запропонує збільшити щоденний час." }, { q: "Треба добре знати польську?", a: "Інтерфейс доступний п'ятьма мовами, а ключові формулювання поступово переходять польською." }],
+    trialLabel: "Пробний урок", correct: "Правильно!", tryAgain: "Майже. Спробуй ще раз.", next: "Далі", finish: "Завершити урок", completedTitle: "Перший крок зроблено", completedBody: "Пробний урок завершено. Створи акаунт, щоб зберегти прогрес і дізнаватися про нові уроки.", close: "Закрити", questionOf: "питання", footerBody: "Історія й культура Польщі — зрозумілою мовою, у правильному темпі.", footerNote: "Незалежний освітній проєкт. Не є офіційним державним сервісом."
+  },
+  be: {
+    languageLabel: "Мова інтэрфейсу", navPath: "Праграма", navMethod: "Як гэта працуе", navPricing: "Тарыфы",
+    heroEyebrow: "Падрыхтоўка да Карты паляка без сухой зубрэжкі", heroTitle: "Здай сумоўе на Карту паляка ўпэўнена", heroBody: "Гісторыя, традыцыі, культура і важныя даты ператвораны ў кароткія ўрокі, паўторы і трэніроўку сапраўднага сумоўя.", heroProof: "На аснове канспектаў, па якіх экзамен ужо здадзены", trialCta: "Паспрабаваць бясплатна", planCta: "Наладзіць план",
+    previewToday: "Твая мэта сёння", previewTopic: "Нараджэнне польскай дзяржавы", previewQuestion: "У якім годзе адбылося Хрышчэнне Польшчы?", previewProgress: "3 з 5 крокаў", previewStreak: "7 дзён запар",
+    pathEyebrow: "Ад 966 года да сучаснай Польшчы", pathTitle: "Што даступна ў раннім доступе", pathBody: "Тры гатовыя ўрокі паказваюць рэальны фармат курса. Новыя тэмы будуць дадавацца пасля beta-тэсту.",
+    modules: [{ title: "Фундамент гісторыі", body: "Хрышчэнне Польшчы, першыя кіраўнікі і ключавыя даты дзяржавы.", meta: "1 урок · 6 заданняў" }, { title: "Незалежнасць і XX стагоддзе", body: "Падзелы, Канстытуцыя 3 мая і аднаўленне незалежнасці.", meta: "1 урок · 6 заданняў" }, { title: "Святы і традыцыі", body: "Вігілія, Вялікдзень і важныя польскія звычаі.", meta: "1 урок · 6 заданняў" }],
+    methodEyebrow: "Штодня — адна ясная перамога", methodTitle: "Як праходзіць навучанне", methodSteps: [{ title: "Зразумей", body: "Кароткая гісторыя з кантэкстам замест бяздумнага спісу дат." }, { title: "Адкажы", body: "Выберы варыянты, злучы пары, увядзі адказ або збяры храналогію." }, { title: "Замацуй", body: "Сістэма верне пытанне менавіта тады, калі яно пачынае забывацца." }],
+    plannerEyebrow: "Экзамен задае тэмп — не шаблон курса", plannerTitle: "План, які паскараецца разам з дэдлайнам", plannerBody: "Пазнач дату, даступны час і жаданы тэмп. PolskaGo пералічыць новыя карткі, паўторы і працягласць занятку.", calculateCta: "Разлічыць мой дзень", planTitle: "Твой персанальны план", examDate: "Дата экзамену", dailyMinutes: "Хвілін на дзень", paceLegend: "Тэмп навучання", relaxed: "Спакойна", balanced: "Баланс", sprint: "Спрынт", daysUntilExam: "дзён да экзамену", newUnits: "новых картак", reviewUnits: "паўтораў", estimatedMinutes: "хвілін на сесію", overload: "Тэрмін вельмі блізка — павяліч час на дзень або абяры пазнейшую дату.",
+
+    pricingEyebrow: "Пачні бясплатна, плаці толькі за поўны маршрут", pricingTitle: "Абяры рэжым падрыхтоўкі", pricingBody: "Спачатку прайдзі бясплатны ўрок. Ранні доступ адкрывае гатовыя ўрокі і ўсе будучыя beta-абнаўленні.",
+    plans: [{ id: "trial", name: "Пробны", price: "0 zł", suffix: "назаўсёды", description: "Правер фармат без карткі і рэгістрацыі.", features: ["1 інтэрактыўны ўрок", "4 экзаменацыйныя пытанні", "Папярэдні разлік нагрузкі"], cta: "Адкрыць пробны ўрок" }, { id: "full", name: "Поўны курс", price: "39 zł", suffix: "/ месяц", description: "Уся гісторыя і культура ў спакойным рытме.", features: ["Усе вучэбныя модулі", "Разумныя паўторы", "Асабісты план да экзамену", "Трэніроўка пытанняў"], cta: "Абраць поўны курс", featured: true }, { id: "sprint", name: "Экзамен хутка", price: "69 zł", suffix: "/ месяц", description: "Інтэнсіўны маршрут і больш практыкі штодня.", features: ["Усё з поўнага курса", "Спрынт-план", "Штодзённая сімуляцыя", "Прыярытэт складаных тэм"], cta: "Уключыць спрынт" }],
+    securePayment: "Бяспечная аплата праз Stripe · адмена ў любы момант", faqTitle: "Перад стартам", faq: [{ q: "Гэта афіцыйны дзяржаўны курс?", a: "Не. Гэта незалежны вучэбны сэрвіс. Перад запускам увесь кантэнт пройдзе рэдактарскую праверку." }, { q: "Падыдзе, калі экзамен праз тыдзень?", a: "Так, але план сумленна пакажа інтэнсіўную нагрузку і прапануе павялічыць штодзённы час." }, { q: "Трэба добра ведаць польскую?", a: "Інтэрфейс даступны на пяці мовах, а ключавыя фармулёўкі паступова пераходзяць на польскую." }],
+    trialLabel: "Пробны ўрок", correct: "Правільна!", tryAgain: "Амаль. Паспрабуй яшчэ раз.", next: "Далей", finish: "Завяршыць урок", completedTitle: "Першы крок зроблены", completedBody: "Пробны ўрок завершаны. Ствары акаўнт, каб захаваць прагрэс і даведвацца пра новыя ўрокі.", close: "Закрыць", questionOf: "пытанне", footerBody: "Гісторыя і культура Польшчы — зразумелай мовай, у правільным тэмпе.", footerNote: "Незалежны адукацыйны праект. Не з'яўляецца афіцыйным дзяржаўным сэрвісам."
+  },
+  pl: {
+    languageLabel: "Język interfejsu", navPath: "Program", navMethod: "Jak to działa", navPricing: "Cennik",
+    heroEyebrow: "Przygotowanie do Karty Polaka bez suchego wkuwania", heroTitle: "Zdaj rozmowę na Kartę Polaka z pewnością", heroBody: "Historia, tradycje, kultura i ważne daty zamienione w krótkie lekcje, powtórki i trening prawdziwej rozmowy.", heroProof: "Na podstawie notatek, z którymi egzamin został już zdany", trialCta: "Wypróbuj za darmo", planCta: "Ustaw plan",
+    previewToday: "Twój cel na dziś", previewTopic: "Narodziny państwa polskiego", previewQuestion: "W którym roku odbył się chrzest Polski?", previewProgress: "3 z 5 kroków", previewStreak: "7 dni z rzędu",
+    pathEyebrow: "Od 966 roku do współczesnej Polski", pathTitle: "Co jest dostępne we wczesnym dostępie", pathBody: "Trzy gotowe lekcje pokazują rzeczywisty format kursu. Nowe tematy pojawią się po testach beta.",
+    modules: [{ title: "Fundament historii", body: "Chrzest Polski, pierwsi władcy i kluczowe daty państwa.", meta: "1 lekcja · 6 zadań" }, { title: "Niepodległość i XX wiek", body: "Rozbiory, Konstytucja 3 maja i odzyskanie niepodległości.", meta: "1 lekcja · 6 zadań" }, { title: "Święta i tradycje", body: "Wigilia, Wielkanoc i ważne polskie zwyczaje.", meta: "1 lekcja · 6 zadań" }],
+    methodEyebrow: "Każdego dnia jedno jasne zwycięstwo", methodTitle: "Jak wygląda nauka", methodSteps: [{ title: "Zrozum", body: "Krótka historia z kontekstem zamiast bezmyślnej listy dat." }, { title: "Odpowiedz", body: "Wybierz warianty, połącz pary, wpisz odpowiedź lub ułóż chronologię." }, { title: "Utrwal", body: "System przywróci pytanie dokładnie wtedy, gdy zaczyna się zacierać." }],
+    plannerEyebrow: "Egzamin wyznacza tempo — nie szablon kursu", plannerTitle: "Plan, który przyspiesza wraz z terminem", plannerBody: "Podaj datę, dostępny czas i tempo. PolskaGo przeliczy nowe fiszki, powtórki i długość sesji.", calculateCta: "Oblicz mój dzień", planTitle: "Twój osobisty plan", examDate: "Data egzaminu", dailyMinutes: "Minut dziennie", paceLegend: "Tempo nauki", relaxed: "Spokojnie", balanced: "Balans", sprint: "Sprint", daysUntilExam: "dni do egzaminu", newUnits: "nowych fiszek", reviewUnits: "powtórek", estimatedMinutes: "minut na sesję", overload: "Termin jest bardzo blisko — zwiększ czas dziennie lub wybierz późniejszą datę.",
+
+    pricingEyebrow: "Zacznij za darmo, płać tylko za pełną trasę", pricingTitle: "Wybierz tryb przygotowania", pricingBody: "Najpierw przejdź bezpłatną lekcję. Wczesny dostęp otwiera gotowe lekcje i wszystkie przyszłe aktualizacje beta.",
+    plans: [{ id: "trial", name: "Próbny", price: "0 zł", suffix: "na zawsze", description: "Sprawdź format bez karty i rejestracji.", features: ["1 interaktywna lekcja", "4 pytania egzaminacyjne", "Wstępne obliczenie obciążenia"], cta: "Otwórz lekcję próbną" }, { id: "full", name: "Pełny kurs", price: "39 zł", suffix: "/ miesiąc", description: "Cała historia i kultura w spokojnym rytmie.", features: ["Wszystkie moduły", "Inteligentne powtórki", "Plan do egzaminu", "Trening pytań"], cta: "Wybierz pełny kurs", featured: true }, { id: "sprint", name: "Egzamin blisko", price: "69 zł", suffix: "/ miesiąc", description: "Intensywna trasa i więcej praktyki każdego dnia.", features: ["Wszystko z pełnego kursu", "Plan sprint", "Codzienna symulacja", "Priorytet trudnych tematów"], cta: "Włącz sprint" }],
+    securePayment: "Bezpieczna płatność Stripe · anulowanie w dowolnym momencie", faqTitle: "Przed startem", faq: [{ q: "Czy to oficjalny kurs państwowy?", a: "Nie. To niezależny serwis edukacyjny. Przed premierą cała treść przejdzie redakcję merytoryczną." }, { q: "Czy nadaje się, gdy egzamin jest za tydzień?", a: "Tak, ale plan uczciwie pokaże intensywne obciążenie i zaproponuje więcej czasu dziennie." }, { q: "Czy muszę dobrze znać polski?", a: "Interfejs działa w pięciu językach, a kluczowe sformułowania stopniowo przechodzą na język polski." }],
+    trialLabel: "Lekcja próbna", correct: "Dobrze!", tryAgain: "Prawie. Spróbuj jeszcze raz.", next: "Dalej", finish: "Zakończ lekcję", completedTitle: "Pierwszy krok za Tobą", completedBody: "Lekcja próbna ukończona. Utwórz konto, aby zapisać postęp i otrzymywać nowe lekcje.", close: "Zamknij", questionOf: "pytanie", footerBody: "Historia i kultura Polski — prostym językiem, we właściwym tempie.", footerNote: "Niezależny projekt edukacyjny. Nie jest oficjalnym serwisem państwowym."
+  },
+  en: {
+    languageLabel: "Interface language", navPath: "Curriculum", navMethod: "How it works", navPricing: "Pricing",
+    heroEyebrow: "Karta Polaka preparation without dry memorisation", heroTitle: "Pass your Karta Polaka interview with confidence", heroBody: "Polish history, traditions, culture and key dates turned into short lessons, smart reviews and realistic interview practice.", heroProof: "Built from the notes that already helped pass the interview", trialCta: "Try it free", planCta: "Set my plan",
+    previewToday: "Your goal today", previewTopic: "The birth of the Polish state", previewQuestion: "In which year was Poland baptised?", previewProgress: "3 of 5 steps", previewStreak: "7-day streak",
+    pathEyebrow: "From 966 to modern Poland", pathTitle: "Available in early access", pathBody: "Three complete lessons show the real course format. New topics will be added after beta testing.",
+    modules: [{ title: "History foundations", body: "The baptism of Poland, its first rulers and key state dates.", meta: "1 lesson · 6 exercises" }, { title: "Independence and the 20th century", body: "Partitions, the 3 May Constitution and restored independence.", meta: "1 lesson · 6 exercises" }, { title: "Holidays and traditions", body: "Christmas Eve, Easter and important Polish customs.", meta: "1 lesson · 6 exercises" }],
+    methodEyebrow: "One clear win every day", methodTitle: "How learning works", methodSteps: [{ title: "Understand", body: "A short story with context instead of a mindless list of dates." }, { title: "Answer", body: "Select options, match pairs, type an answer or build a timeline." }, { title: "Retain", body: "The system brings the question back just as it starts fading." }],
+    plannerEyebrow: "Your exam sets the pace — not a course template", plannerTitle: "A plan that accelerates with your deadline", plannerBody: "Set the date, available time and preferred pace. PolskaGo recalculates new cards, reviews and session length.", calculateCta: "Calculate my day", planTitle: "Your personal plan", examDate: "Exam date", dailyMinutes: "Minutes per day", paceLegend: "Learning pace", relaxed: "Relaxed", balanced: "Balanced", sprint: "Sprint", daysUntilExam: "days until the exam", newUnits: "new cards", reviewUnits: "reviews", estimatedMinutes: "minutes per session", overload: "The deadline is very close — add more daily time or choose a later date.",
+
+    pricingEyebrow: "Start free, pay only for the full route", pricingTitle: "Choose your preparation mode", pricingBody: "Start with the free lesson. Early access unlocks every ready lesson and all future beta updates.",
+    plans: [{ id: "trial", name: "Trial", price: "0 zł", suffix: "forever", description: "Test the format without a card or registration.", features: ["1 interactive lesson", "4 exam questions", "Preliminary workload plan"], cta: "Open trial lesson" }, { id: "full", name: "Full course", price: "39 zł", suffix: "/ month", description: "All history and culture at a steady pace.", features: ["Every learning module", "Smart reviews", "Personal exam plan", "Question practice"], cta: "Choose full course", featured: true }, { id: "sprint", name: "Exam soon", price: "69 zł", suffix: "/ month", description: "An intensive route with more daily practice.", features: ["Everything in Full", "Sprint plan", "Daily simulation", "Hard-topic priority"], cta: "Enable sprint" }],
+    securePayment: "Secure Stripe payment · cancel any time", faqTitle: "Before you begin", faq: [{ q: "Is this an official government course?", a: "No. It is an independent learning service. All content will receive an editorial accuracy review before launch." }, { q: "Will it work if my exam is next week?", a: "Yes, but the plan will honestly show an intensive workload and suggest more daily time." }, { q: "Do I need strong Polish?", a: "The interface supports five languages while key interview phrases progressively move into Polish." }],
+    trialLabel: "Trial lesson", correct: "Correct!", tryAgain: "Almost. Try again.", next: "Continue", finish: "Finish lesson", completedTitle: "First step complete", completedBody: "Trial complete. Create an account to save your progress and hear about new lessons.", close: "Close", questionOf: "question", footerBody: "Polish history and culture — clearly explained, at the right pace.", footerNote: "Independent educational project. Not an official government service."
+  }
+} as const;

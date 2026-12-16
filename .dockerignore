@@ -1,0 +1,13 @@
+node_modules
+.next
+.data
+artifacts
+coverage
+.git
+.vercel
+.env
+.env.*
+!.env.example
+npm-debug.log*
+Dockerfile*
+DEPLOYMENT.md
